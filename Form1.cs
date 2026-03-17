@@ -9,6 +9,7 @@ using Microsoft.VisualBasic.Logging;
 
 namespace Pe_portSeries
 {
+    // le relancer une deuxieme fois pour voir le resultat de la carte, si il n'apparait pas la premiere fois
     public partial class Form1 : Form
     {
         private SerialPort portToRead;
